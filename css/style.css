@@ -1,0 +1,45 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+h1 {
+    color: #1e3a5f;
+    letter-spacing: 1px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+h3 {
+    color: #1e3a5f;
+    font-weight: bold;
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+#errorMessage {
+    font-weight: bold;
+}
+
+#studentsContainer,
+#mercyReport {
+    padding: 10px;
+}
